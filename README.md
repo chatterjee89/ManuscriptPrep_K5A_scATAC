@@ -1,23 +1,23 @@
-# scATAC-seq Super-Enhancer and Chromatin Accessibility Analysis — BPTF in Mouse Mammary Epithelial Cells
+# scATAC-seq Super-Enhancer and Chromatin Accessibility Analysis
 
-Source code and processed data files accompanying the Cell 2025 manuscript on BPTF-dependent chromatin regulation in mouse mammary epithelial cells.
+Source code and processed data files accompanying Lewis et al. manuscript on cell-type specific chromatin accessibility in mouse mammary epithelial cells with Krt5>Brca1KO+p53het mice.
 
 ## Biological context
 
-**System:** Wild-type (WT2) mouse mammary epithelial cells — K5A (Keratin5-based) lineage tracing model  
+**System:** Wild-type (WT2) mouse mammary epithelial cells — K5A (Krt5>Brca1KO+p53het) tumor model  
 **Genome:** mm10 (GRCm38)  
 **Cell types:**
 | Label | Cell type |
 |-------|-----------|
 | BMyo | Basal myoepithelial |
-| ML (BL) | Mixed-lineage (basal-luminal hybrid) |
+| ML (BL) | Mixed-lineage (basal-luminal) |
 | LASPs | Luminal alveolar secretory progenitors |
 | LHS | Luminal hormone-sensing |
 
-The mixed-lineage (ML / BL) cell type occupies a transitional chromatin state between basal and luminal identity. These cells carry accessible super-enhancers at genes linked to luminal fate while retaining basal chromatin marks — a state that depends on the chromatin remodeller BPTF (bromodomain PHD finger transcription factor, subunit of the NURF complex).
+The mixed-lineage (ML / BL) cell type occupies a transitional chromatin state between basal and luminal identity. These cells carry accessible super-enhancers at genes linked to luminal fate while retaining basal chromatin marks.
 
 Key gene signatures used:
-- **Brugge BL signature** (257 genes) — marks basal-luminal mammary identity; from the Bhatt/Bhatt et al. Cell 2024 resource via the Bhatt lab
+- **Brugge BL signature** (257 genes) — marks basal-luminal mammary identity; from Joan Brugge
 - **K5A BL-specific markers** — genes associated with accessible super-enhancers unique to the BL cell type in this K5A model
 
 **Organoid experiments:** YAP1 cytoplasmic/nuclear localisation is compared between PBS-treated (control) and TNC (tenascin-C)-treated mammary organoids; lapatinib (LAP) is also used as a perturbation.
@@ -89,7 +89,7 @@ Outputs per cell type (in `data/MACS2_peaks/<CellType>_WT/`):
 
 ### 2. Cell-type marker peaks (Signac/Seurat)
 
-Cell-type-specific "marker peaks" were identified using `Signac::FindMarkers()` on the processed scATAC-seq Seurat/Signac object (WT2 sample). Each BED/CSV file (`data/marker_peaks/*_markerPeaks.*`) reports peaks enriched in one cell type vs all others, ranked by log2 fold change:
+Cell-type-specific "marker peaks" were identified using `Signac::FindMarkers()` on the processed scATAC-seq Seurat/Signac object (WT sample). Each BED/CSV file (`data/marker_peaks/*_markerPeaks.*`) reports peaks enriched in one cell type vs all others, ranked by log2 fold change:
 
 | File | Peaks |
 |------|-------|
