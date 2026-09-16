@@ -1,5 +1,7 @@
 # scATAC-seq Super-Enhancer and Chromatin Accessibility Analysis
 
+> AI tools were used in developing this repository — see [AI_DISCLOSURE.md](AI_DISCLOSURE.md) for details.
+
 Source code and processed data files accompanying Lewis et al. manuscript on cell-type specific chromatin accessibility in mouse mammary epithelial cells with Krt5>Brca1KO+p53het mice.
 
 ## Biological context
