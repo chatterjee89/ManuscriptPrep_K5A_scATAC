@@ -1,10 +1,8 @@
 # AI Disclosure
 
-AI tools (Claude, Anthropic) were used throughout this project as a force
-multiplier for a human-directed research workflow — not as a substitute for
-the researcher's own design, judgment, or scientific reasoning. All code
+AI tools (Claude, Anthropic) were used for organization and code streamlining. All code
 that AI tools touched was built on top of human-written analysis code and
-methodology; AI did not originate the science.
+methodology; AI did not originate/alter the science.
 
 Specific uses include:
 
